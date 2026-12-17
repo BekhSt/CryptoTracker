@@ -1,24 +1,39 @@
-//
-//  ContentView.swift
-//  CryptoTracker
-//
-//  Created by ІПЗ-31/1 on 17.12.2026.
-//
-
 import SwiftUI
 
 struct ContentView: View {
+
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        TabView {
+
+            MarketView()
+                .tabItem {
+                    Label(
+                        "Market",
+                        systemImage: "chart.line.uptrend.xyaxis"
+                    )
+                }
+
+            WatchlistView()
+                .tabItem {
+                    Label(
+                        "Watchlist",
+                        systemImage: "star.fill"
+                    )
+                }
+
+            ProfileView()
+                .tabItem {
+                    Label(
+                        "Profile",
+                        systemImage: "person.crop.circle"
+                    )
+                }
         }
-        .padding()
     }
 }
 
 #Preview {
     ContentView()
+        .environmentObject(CryptoViewModel())
+        .environmentObject(WatchlistViewModel())
 }

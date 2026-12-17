@@ -11,6 +11,18 @@
 		2352D95830D40BDE0045027B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2352D95730D40BDE0045027B /* ContentView.swift */; };
 		2352D95A30D40BE00045027B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2352D95930D40BE00045027B /* Assets.xcassets */; };
 		2352D95D30D40BE00045027B /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2352D95C30D40BE00045027B /* Preview Assets.xcassets */; };
+		2352D96530D40D960045027B /* Coin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2352D96430D40D960045027B /* Coin.swift */; };
+		2352D96830D40F740045027B /* CoinGeckoService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2352D96730D40F740045027B /* CoinGeckoService.swift */; };
+		2352D96A30D40FF00045027B /* Secrets.plist in Resources */ = {isa = PBXBuildFile; fileRef = 2352D96930D40FF00045027B /* Secrets.plist */; };
+		2352D96D30D411BE0045027B /* CryptoViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2352D96C30D411BE0045027B /* CryptoViewModel.swift */; };
+		2352D97130D415CB0045027B /* MarketView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2352D97030D415CB0045027B /* MarketView.swift */; };
+		2352D97330D418030045027B /* PricePoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2352D97230D418030045027B /* PricePoint.swift */; };
+		2352D97530D41A270045027B /* CoinDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2352D97430D41A270045027B /* CoinDetailViewModel.swift */; };
+		2352D97830D41AD30045027B /* CoinDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2352D97730D41AD30045027B /* CoinDetailView.swift */; };
+		2352D97A30D420070045027B /* WatchlistViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2352D97930D420070045027B /* WatchlistViewModel.swift */; };
+		2352D97D30D421FA0045027B /* WatchlistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2352D97C30D421FA0045027B /* WatchlistView.swift */; };
+		2352D97F30D423EA0045027B /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2352D97E30D423EA0045027B /* ProfileViewModel.swift */; };
+		2352D98230D424490045027B /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2352D98130D424490045027B /* ProfileView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,6 +31,18 @@
 		2352D95730D40BDE0045027B /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		2352D95930D40BE00045027B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		2352D95C30D40BE00045027B /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		2352D96430D40D960045027B /* Coin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coin.swift; sourceTree = "<group>"; };
+		2352D96730D40F740045027B /* CoinGeckoService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinGeckoService.swift; sourceTree = "<group>"; };
+		2352D96930D40FF00045027B /* Secrets.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Secrets.plist; sourceTree = "<group>"; };
+		2352D96C30D411BE0045027B /* CryptoViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CryptoViewModel.swift; sourceTree = "<group>"; };
+		2352D97030D415CB0045027B /* MarketView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketView.swift; sourceTree = "<group>"; };
+		2352D97230D418030045027B /* PricePoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PricePoint.swift; sourceTree = "<group>"; };
+		2352D97430D41A270045027B /* CoinDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinDetailViewModel.swift; sourceTree = "<group>"; };
+		2352D97730D41AD30045027B /* CoinDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoinDetailView.swift; sourceTree = "<group>"; };
+		2352D97930D420070045027B /* WatchlistViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchlistViewModel.swift; sourceTree = "<group>"; };
+		2352D97C30D421FA0045027B /* WatchlistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchlistView.swift; sourceTree = "<group>"; };
+		2352D97E30D423EA0045027B /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		2352D98130D424490045027B /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,6 +75,11 @@
 		2352D95430D40BDE0045027B /* CryptoTracker */ = {
 			isa = PBXGroup;
 			children = (
+				2352D96330D40D710045027B /* Models */,
+				2352D96630D40F4B0045027B /* Services */,
+				2352D96B30D4119A0045027B /* ViewModels */,
+				2352D96E30D415020045027B /* Views */,
+				2352D96930D40FF00045027B /* Secrets.plist */,
 				2352D95530D40BDE0045027B /* CryptoTrackerApp.swift */,
 				2352D95730D40BDE0045027B /* ContentView.swift */,
 				2352D95930D40BE00045027B /* Assets.xcassets */,
@@ -65,6 +94,77 @@
 				2352D95C30D40BE00045027B /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		2352D96330D40D710045027B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2352D96430D40D960045027B /* Coin.swift */,
+				2352D97230D418030045027B /* PricePoint.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		2352D96630D40F4B0045027B /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				2352D96730D40F740045027B /* CoinGeckoService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2352D96B30D4119A0045027B /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				2352D96C30D411BE0045027B /* CryptoViewModel.swift */,
+				2352D97430D41A270045027B /* CoinDetailViewModel.swift */,
+				2352D97930D420070045027B /* WatchlistViewModel.swift */,
+				2352D97E30D423EA0045027B /* ProfileViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		2352D96E30D415020045027B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2352D98030D424250045027B /* Profile */,
+				2352D97B30D421B80045027B /* Watchlist */,
+				2352D97630D41AB00045027B /* Detail */,
+				2352D96F30D4158E0045027B /* Market */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		2352D96F30D4158E0045027B /* Market */ = {
+			isa = PBXGroup;
+			children = (
+				2352D97030D415CB0045027B /* MarketView.swift */,
+			);
+			path = Market;
+			sourceTree = "<group>";
+		};
+		2352D97630D41AB00045027B /* Detail */ = {
+			isa = PBXGroup;
+			children = (
+				2352D97730D41AD30045027B /* CoinDetailView.swift */,
+			);
+			path = Detail;
+			sourceTree = "<group>";
+		};
+		2352D97B30D421B80045027B /* Watchlist */ = {
+			isa = PBXGroup;
+			children = (
+				2352D97C30D421FA0045027B /* WatchlistView.swift */,
+			);
+			path = Watchlist;
+			sourceTree = "<group>";
+		};
+		2352D98030D424250045027B /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				2352D98130D424490045027B /* ProfileView.swift */,
+			);
+			path = Profile;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -125,6 +225,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2352D96A30D40FF00045027B /* Secrets.plist in Resources */,
 				2352D95D30D40BE00045027B /* Preview Assets.xcassets in Resources */,
 				2352D95A30D40BE00045027B /* Assets.xcassets in Resources */,
 			);
@@ -137,8 +238,19 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2352D96830D40F740045027B /* CoinGeckoService.swift in Sources */,
+				2352D98230D424490045027B /* ProfileView.swift in Sources */,
+				2352D96530D40D960045027B /* Coin.swift in Sources */,
+				2352D97A30D420070045027B /* WatchlistViewModel.swift in Sources */,
+				2352D97130D415CB0045027B /* MarketView.swift in Sources */,
 				2352D95830D40BDE0045027B /* ContentView.swift in Sources */,
+				2352D97530D41A270045027B /* CoinDetailViewModel.swift in Sources */,
+				2352D97830D41AD30045027B /* CoinDetailView.swift in Sources */,
 				2352D95630D40BDE0045027B /* CryptoTrackerApp.swift in Sources */,
+				2352D97330D418030045027B /* PricePoint.swift in Sources */,
+				2352D97F30D423EA0045027B /* ProfileViewModel.swift in Sources */,
+				2352D96D30D411BE0045027B /* CryptoViewModel.swift in Sources */,
+				2352D97D30D421FA0045027B /* WatchlistView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
