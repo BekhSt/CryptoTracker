@@ -36,6 +36,7 @@ final class CoinDetailViewModel: ObservableObject {
 
         isLoading = true
         errorMessage = nil
+        priceHistory = []
 
         defer {
             isLoading = false
